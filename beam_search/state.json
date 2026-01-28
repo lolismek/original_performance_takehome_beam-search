@@ -1,0 +1,22 @@
+{
+  "generation": 0,
+  "baseline_cycles": 147734,
+  "best_ever": {
+    "cycles": 147734,
+    "generation": 0,
+    "path": "baseline"
+  },
+  "current_beam": [
+    {
+      "id": "gen0_baseline",
+      "cycles": 147734,
+      "parent": null,
+      "description": "Original unoptimized baseline",
+      "path": "baseline"
+    }
+  ],
+  "lineage": {
+    "gen0_baseline": []
+  },
+  "pending_evaluations": []
+}
